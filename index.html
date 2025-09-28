@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+
+        <div class="header-container">
+            <h1 class="app-title">Smart Study Planner</h1>
+            <div class="current-date" id="current-date"></div>
+        </div>
+
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-icon purple-icon"><span class="material-icons">lens</span></div>
+                <div class="stat-value-container">
+                    <span class="stat-value">2</span>
+                    <span class="stat-label">Sessions Left</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon green-icon"><span class="material-icons">schedule</span></div>
+                <div class="stat-value-container">
+                    <span class="stat-value">30m</span>
+                    <span class="stat-label">Studied Today</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon orange-icon"><span class="material-icons">book</span></div>
+                <div class="stat-value-container">
+                    <span class="stat-value">1</span>
+                    <span class="stat-label">Completed</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon progress-icon"><span class="material-icons">show_chart</span></div>
+                <div class="stat-value-container">
+                    <span class="stat-value">33%</span>
+                    <span class="stat-label">Progress</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content"><div class="schedule-list">
+    <div class="schedule-item completed">
+        <div class="schedule-details">
+            <div class="subject-and-label">
+                <span class="subject">Mathematics</span>
+                <span class="priority-label high">High</span>
+            </div>
+            <div class="topic">Calculus - Derivatives</div>
+            <div class="time-and-duration">
+                <span class="time">09:00</span>
+                <span class="duration">60 minutes</span>
+            </div>
+        </div>
+        <div class="schedule-actions">
+            <button class="action-btn start-timer-btn" disabled><span class="icon">▷</span> Start Timer</button>
+            <button class="action-btn mark-complete-btn"><span class="icon">✓</span> Completed</button>
+        </div>
+    </div>
+    
+    <div class="schedule-item">
+        <div class="schedule-details">
+            <div class="subject-and-label">
+                <span class="subject">Physics</span>
+                <span class="priority-label medium">Medium</span>
+            </div>
+            <div class="topic">Quantum Mechanics</div>
+            <div class="time-and-duration">
+                <span class="time">10:00</span>
+                <span class="duration">45 minutes</span>
+            </div>
+        </div>
+        <div class="schedule-actions">
+            <button class="action-btn start-timer-btn"><span class="icon">▷</span> Start Timer</button>
+            <button class="action-btn mark-complete-btn"><span class="icon">✓</span> Mark Complete</button>
+        </div>
+    </div>
+
+    <div class="schedule-item">
+        <div class="schedule-details">
+            <div class="subject-and-label">
+                <span class="subject">History</span>
+                <span class="priority-label high">High</span>
+            </div>
+            <div class="topic">World War II</div>
+            <div class="time-and-duration">
+                <span class="time">11:00</span>
+                <span class="duration">90 minutes</span>
+            </div>
+        </div>
+        <div class="schedule-actions">
+            <button class="action-btn start-timer-btn"><span class="icon">▷</span> Start Timer</button>
+            <button class="action-btn mark-complete-btn"><span class="icon">✓</span> Mark Complete</button>
+        </div>
+    </div>
+
+    <div class="schedule-item">
+        <div class="schedule-details">
+            <div class="subject-and-label">
+                <span class="subject">Chemistry</span>
+                <span class="priority-label medium">Medium</span>
+            </div>
+            <div class="topic">Organic Chemistry Basics</div>
+            <div class="time-and-duration">
+                <span class="time">14:00</span>
+                <span class="duration">60 minutes</span>
+            </div>
+        </div>
+        <div class="schedule-actions">
+            <button class="action-btn start-timer-btn"><span class="icon">▷</span> Start Timer</button>
+            <button class="action-btn mark-complete-btn"><span class="icon">✓</span> Mark Complete</button>
+        </div>
+    </div>
+</div>
+            <div class="pomodoro-timer-container">
+                <h3 class="pomodoro-title">Pomodoro Timer</h3>
+                <div class="timer-tabs">
+                    <button class="timer-tab active" data-time="25">Focus</button>
+                    <button class="timer-tab" data-time="5">Short</button>
+                    <button class="timer-tab" data-time="15">Long</button>
+                </div>
+                <div class="timer-display-container">
+                    <span id="timer-display">25:00</span>
+                    <span class="session-label">Focus Session</span>
+                </div>
+                <div class="timer-controls">
+                    <button id="start-pause-btn" class="control-btn">▶</button>
+                    <button id="reset-btn" class="control-btn">↺</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
